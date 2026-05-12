@@ -1,0 +1,14 @@
+{
+    "expected_columns": ["Name", "Age", "Dept"],
+    "column_aliases": {
+        "employee_name": "Name",
+        "emp name": "Name",
+        "department": "Dept",
+        "age_years": "Age"
+    },
+    "column_configs": [
+        {"column_name": "Age", "target_type": "numeric"},
+        {"column_name": "Name", "target_type": "string"},
+        {"column_name": "Dept", "target_type": "string"}
+    ]
+}

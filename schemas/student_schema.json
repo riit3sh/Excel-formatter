@@ -1,0 +1,16 @@
+{
+    "expected_columns": ["Student ID", "Full Name", "Grade", "Major"],
+    "column_aliases": {
+        "id": "Student ID",
+        "student_id": "Student ID",
+        "name": "Full Name",
+        "score": "Grade",
+        "course": "Major"
+    },
+    "column_configs": [
+        {"column_name": "Student ID", "target_type": "string"},
+        {"column_name": "Full Name", "target_type": "string"},
+        {"column_name": "Grade", "target_type": "numeric"},
+        {"column_name": "Major", "target_type": "string"}
+    ]
+}
